@@ -1,0 +1,6 @@
+{
+  "vibber": {
+    "type": "http",
+    "url": "https://gateway.vibber.ai/mcp"
+  }
+}

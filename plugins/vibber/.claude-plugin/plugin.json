@@ -1,0 +1,12 @@
+{
+  "name": "vibber",
+  "version": "0.1.0",
+  "description": "Connects Claude to your company's systems through Vibber, with the access your organization has given you.",
+  "author": {
+    "name": "Vibber",
+    "url": "https://vibber.ai"
+  },
+  "homepage": "https://vibber.ai",
+  "repository": "https://github.com/vibber-ai/vibber-plugins",
+  "keywords": ["vibber", "mcp", "gateway", "connectors"]
+}

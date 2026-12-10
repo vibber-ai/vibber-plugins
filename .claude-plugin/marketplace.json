@@ -1,0 +1,17 @@
+{
+  "name": "vibber-plugins",
+  "description": "Vibber's plugins for Claude.",
+  "owner": {
+    "name": "Vibber",
+    "url": "https://vibber.ai"
+  },
+  "plugins": [
+    {
+      "name": "vibber",
+      "source": "./plugins/vibber",
+      "description": "Connects Claude to your company's systems through Vibber, with the access your organization has given you.",
+      "category": "productivity",
+      "homepage": "https://vibber.ai"
+    }
+  ]
+}
