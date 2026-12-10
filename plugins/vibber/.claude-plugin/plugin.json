@@ -8,5 +8,11 @@
   },
   "homepage": "https://vibber.ai",
   "repository": "https://github.com/vibber-ai/vibber-plugins",
-  "keywords": ["vibber", "mcp", "gateway", "connectors"]
+  "keywords": [
+    "vibber",
+    "mcp",
+    "gateway",
+    "connectors"
+  ],
+  "license": "MIT"
 }
