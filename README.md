@@ -28,3 +28,8 @@ The tools you see depend on your organization: the connectors it has installed a
 ## Support
 
 Write to us from the app at [app.vibber.ai](https://app.vibber.ai), or open an issue here.
+
+## Terms and privacy
+
+- [Terms of Service](https://vibber.ai/terms)
+- [Privacy notice](https://vibber.ai/privacy)

@@ -14,5 +14,6 @@
     "gateway",
     "connectors"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vibber.ai/privacy"
 }
